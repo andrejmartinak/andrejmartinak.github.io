@@ -3,7 +3,11 @@ Type:
 URL:
 Value:
 tags:
+title: Name ideas
 share: true
+build:
+  list: never
+  render: always
 hiddenInHomeList: true
 ---
 
