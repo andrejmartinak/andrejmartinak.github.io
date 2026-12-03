@@ -4,6 +4,7 @@ URL:
 Value:
 tags:
 share: true
+hiddenInHomeList: true
 ---
 
 2 hlasky
