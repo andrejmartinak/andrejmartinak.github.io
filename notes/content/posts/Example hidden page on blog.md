@@ -8,7 +8,7 @@ date:
 draft: false
 tags: []
 description:
-_build:
+build:
   list: never
   render: always
 hiddenInHomeList: true
